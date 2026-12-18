@@ -1,7 +1,6 @@
 {
   "$schema": "https://json.swell.store/setting.json",
   "label": "Connection",
-  "description": "The PostHog project your store events are sent to.",
   "fields": [
     {
       "id": "api_key",
@@ -9,7 +8,7 @@
       "label": "Project API key",
       "placeholder": "phc_...",
       "required": true,
-      "description": "PostHog → Project settings → Project API key. This key can only send events; it cannot read your PostHog data."
+      "description": "PostHog → Project settings → Project API key. It can only send events, not read your data."
     },
     {
       "id": "host",
@@ -35,8 +34,7 @@
       "label": "Send test event",
       "function": "posthog-test",
       "loading_label": "Sending test event…",
-      "hint": "Sends one \"Swell Test Event\" to your PostHog project to check the connection.",
-      "description": "Save the settings first: actions are disabled while there are unsaved changes."
+      "hint": "Sends one \"Swell Test Event\""
     }
   ]
 }

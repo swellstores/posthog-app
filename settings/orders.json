@@ -1,7 +1,6 @@
 {
   "$schema": "https://json.swell.store/setting.json",
   "label": "Orders",
-  "description": "Order lifecycle events. Hover an event to see when it is sent.",
   "fields": [
     {
       "type": "field_row",
@@ -21,7 +20,6 @@
         {
           "id": "order_cancelled_enabled",
           "label": "Order cancelled",
-          "description": "When an order is cancelled.",
           "default": true,
           "type": "toggle"
         }

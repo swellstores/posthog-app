@@ -7,6 +7,5 @@ Connect a PostHog project with its project API key, pick US Cloud, EU Cloud or y
 - **Ready for revenue analytics.** Add Payment Completed and Order Refunded as revenue events in PostHog, with revenue in cents and its currency.
 - **Subscriptions, start to churn.** Subscription Started, Renewed, Payment Failed and Cancelled with the reason, plus Paused and Resumed if you turn them on.
 - **Each event once.** A delivery that Swell retries keeps its event ID, so PostHog drops the duplicate.
-- **You choose what's sent.** Turn each event on or off in the app settings.
 
 Setup takes a minute. In PostHog, copy the project API key from Project settings. Paste it in the app settings, pick your region and save, then choose Send test event: a Swell Test Event appears in PostHog under Activity. Events are sent from then on, and past orders aren't imported.

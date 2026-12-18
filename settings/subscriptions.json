@@ -1,7 +1,6 @@
 {
   "$schema": "https://json.swell.store/setting.json",
   "label": "Subscriptions",
-  "description": "Subscription lifecycle events. Hover an event to see when it is sent.",
   "fields": [
     {
       "type": "field_row",
@@ -9,7 +8,7 @@
         {
           "id": "subscription_started_enabled",
           "label": "Subscription started",
-          "description": "When a customer starts a subscription, trials included.",
+          "description": "Trials included.",
           "default": true,
           "type": "toggle"
         }
@@ -33,7 +32,6 @@
         {
           "id": "subscription_payment_failed_enabled",
           "label": "Subscription payment failed",
-          "description": "When a subscription charge fails, an early sign of churn.",
           "default": true,
           "type": "toggle"
         }
@@ -45,7 +43,6 @@
         {
           "id": "subscription_cancelled_enabled",
           "label": "Subscription cancelled",
-          "description": "When a subscription is cancelled.",
           "default": true,
           "type": "toggle"
         }
@@ -57,7 +54,6 @@
         {
           "id": "subscription_paused_enabled",
           "label": "Subscription paused",
-          "description": "When a subscription is paused.",
           "default": false,
           "type": "toggle"
         }
@@ -69,7 +65,6 @@
         {
           "id": "subscription_resumed_enabled",
           "label": "Subscription resumed",
-          "description": "When a paused subscription is resumed.",
           "default": false,
           "type": "toggle"
         }
