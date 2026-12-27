@@ -9,28 +9,28 @@
 	"version": "1.0.8",
 	"images": [
 		{
-			"id": "events",
-			"image_src": "assets/images/1-events.png",
-			"title": "Every order, in PostHog",
-			"description": "Orders, payments and subscriptions arrive in PostHog as server-side events, tied to the customer's account and email."
+			"id": "cover",
+			"title": "PostHog for Swell",
+			"description": "Orders, payments, refunds and subscriptions in PostHog, each tied to the customer behind it.",
+			"image_src": "assets/images/1-cover.png"
+		},
+		{
+			"id": "how-it-works",
+			"title": "From checkout to your PostHog charts",
+			"description": "Swell sends each event itself, so ad blockers can't stop it, with the customer's name and email.",
+			"image_src": "assets/images/2-how-it-works.png"
 		},
 		{
 			"id": "revenue",
-			"image_src": "assets/images/2-revenue.png",
-			"title": "Revenue you can trust",
-			"description": "Add Payment Completed and Order Refunded as revenue events. Every charge counts once, and refunds subtract revenue, partial ones too."
+			"title": "Revenue that adds up, refunds included",
+			"description": "Every charge counts once, for orders and subscriptions alike, and refunds subtract revenue, partial ones too.",
+			"image_src": "assets/images/3-revenue.png"
 		},
 		{
-			"id": "subscriptions",
-			"image_src": "assets/images/3-subscriptions.png",
-			"title": "Subscriptions, start to churn",
-			"description": "Starts, renewals, failed payments and cancellations land on every customer's timeline."
-		},
-		{
-			"id": "setup",
-			"image_src": "assets/images/4-setup.png",
-			"title": "Set up in a minute",
-			"description": "Paste your PostHog project key, pick US, EU or your own host, send a test event and choose which events to send."
+			"id": "choose-events",
+			"title": "Choose the events PostHog gets",
+			"description": "Turn each order, payment, refund and subscription event on or off.",
+			"image_src": "assets/images/4-choose-events.png"
 		}
 	],
 	"permissions": [
