@@ -6,7 +6,7 @@
 	"id": "posthog",
 	"name": "PostHog",
 	"type": "integration",
-	"version": "1.0.8",
+	"version": "1.0.9",
 	"images": [
 		{
 			"id": "cover",
